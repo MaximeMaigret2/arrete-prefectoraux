@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ef40fd4f-31d2-4c5f-bb98-2f31ccaf74b2",
+    "departement_code": "27",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-01-23T00:00:00.000Z",
+    "date_fin": "2026-03-08T00:00:00.000Z",
+    "reference_arrete": "27-2026-01-20-00003",
+    "autorite_signataire": "Le Préfet de l'Eure",
+    "source_url": null,
+    "date_saisie": "2026-10-01T10:47:28.271Z",
+    "connecteur_id": "prefecture-27",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "c99002d5-637e-455f-a5d9-b2f7cd4614c6",
+    "departement_code": "27",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-04-03T00:00:00.000Z",
+    "date_fin": "2026-05-10T00:00:00.000Z",
+    "reference_arrete": "27-2026-04-03-00002",
+    "autorite_signataire": "Le Préfet de l'Eure",
+    "source_url": null,
+    "date_saisie": "2026-10-01T10:47:28.271Z",
+    "connecteur_id": "prefecture-27",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "f09c5c64-1898-4d76-8945-7ebc34c3d148",
+    "departement_code": "27",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-05-22T00:00:00.000Z",
+    "date_fin": "2026-06-22T00:00:00.000Z",
+    "reference_arrete": "27-2026-05-22-00003",
+    "autorite_signataire": "Le Préfet de l'Eure",
+    "source_url": null,
+    "date_saisie": "2026-10-01T10:47:28.271Z",
+    "connecteur_id": "prefecture-27",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "6a52e4ef-a028-47b0-a4e4-3b25952a2f87",
+    "departement_code": "27",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-06-26T00:00:00.000Z",
+    "date_fin": "2026-09-15T00:00:00.000Z",
+    "reference_arrete": "27-2026-06-26-00002",
+    "autorite_signataire": "Le Préfet de l'Eure",
+    "source_url": null,
+    "date_saisie": "2026-10-01T10:47:28.271Z",
+    "connecteur_id": "prefecture-27",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "9f3543ce-8c1d-435f-ac2b-91a4cae41948",
+    "departement_code": "27",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-09-11T00:00:00.000Z",
+    "date_fin": "2026-10-12T00:00:00.000Z",
+    "reference_arrete": "27-2026-09-11-00001",
+    "autorite_signataire": "Le Préfet de l'Eure",
+    "source_url": null,
+    "date_saisie": "2026-10-01T10:47:28.271Z",
+    "connecteur_id": "prefecture-27",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]
