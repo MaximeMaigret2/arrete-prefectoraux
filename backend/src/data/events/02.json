@@ -1,5 +1,18 @@
 [
   {
+    "id": "a51428d3-2489-48bb-9bbe-54ead78c67b2",
+    "departement_code": "02",
+    "type_evenement": "interdiction",
+    "date_debut": "2011-04-29T00:00:00+02:00",
+    "date_fin": "2011-05-02T23:59:00+02:00",
+    "reference_arrete": "Arrêté du 22 avril 2011 (RAA avril 2011 partie 2, p. 623)",
+    "autorite_signataire": "Le Préfet de l'Aisne",
+    "source_url": null,
+    "date_saisie": "2026-10-08T09:08:45.000Z",
+    "connecteur_id": "prefecture-02",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
     "id": "7b0b3154-cae6-42af-bc47-422498754b98",
     "departement_code": "02",
     "type_evenement": "interdiction",
