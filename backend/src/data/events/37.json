@@ -741,6 +741,19 @@
     "methode_collecte": "manuelle_verifiee"
   },
   {
+    "id": "0e094392-7272-49c5-be0c-74a24f9281eb",
+    "departement_code": "37",
+    "type_evenement": "interdiction",
+    "date_debut": "2024-01-12T19:00:00+01:00",
+    "date_fin": "2024-01-15T12:00:00+01:00",
+    "reference_arrete": "37-2024-01-08-00002",
+    "autorite_signataire": "Le Préfet d'Indre-et-Loire",
+    "source_url": null,
+    "date_saisie": "2026-10-08T09:08:45.000Z",
+    "connecteur_id": "prefecture-37",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
     "id": "43de24c2-6d2e-4141-84c4-3f0487901642",
     "departement_code": "37",
     "type_evenement": "interdiction",
@@ -1283,6 +1296,19 @@
     "autorite_signataire": "Le Préfet d'Indre-et-Loire",
     "source_url": null,
     "date_saisie": "2026-10-07T04:16:04.000Z",
+    "connecteur_id": "prefecture-37",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "3838064d-a8df-40f7-b675-e63f9ba29997",
+    "departement_code": "37",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-12-31T12:00:00+01:00",
+    "date_fin": "2026-01-05T12:00:00+01:00",
+    "reference_arrete": "37-2025-12-29-00002",
+    "autorite_signataire": "Le Préfet d'Indre-et-Loire",
+    "source_url": null,
+    "date_saisie": "2026-10-08T09:08:45.000Z",
     "connecteur_id": "prefecture-37",
     "methode_collecte": "manuelle_verifiee"
   },
