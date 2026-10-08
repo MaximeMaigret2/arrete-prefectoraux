@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cf57f239-0901-4e25-a2e8-910a449e1323",
+    "departement_code": "32",
+    "type_evenement": "interdiction",
+    "date_debut": "2021-05-13T00:00:00+02:00",
+    "date_fin": "2021-05-16T00:00:00+02:00",
+    "reference_arrete": "32-2021-05-13-00001",
+    "autorite_signataire": "Le préfet du Gers",
+    "source_url": null,
+    "date_saisie": "2026-10-08T19:01:34.670Z",
+    "connecteur_id": "prefecture-32",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "abf55018-f27a-4a5a-872e-91b0d4749b02",
+    "departement_code": "32",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-05-16T17:00:00+02:00",
+    "date_fin": "2025-05-19T08:00:00+02:00",
+    "reference_arrete": "32-2025-05-16-00005",
+    "autorite_signataire": "Le préfet du Gers",
+    "source_url": null,
+    "date_saisie": "2026-10-08T19:01:34.670Z",
+    "connecteur_id": "prefecture-32",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "d4ae4ece-e2f0-45ef-8261-1f08129ca8c6",
+    "departement_code": "32",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-05-28T18:00:00+02:00",
+    "date_fin": "2025-09-30T08:00:00+02:00",
+    "reference_arrete": "32-2025-05-28-00008",
+    "autorite_signataire": "Le préfet du Gers",
+    "source_url": null,
+    "date_saisie": "2026-10-08T19:01:34.670Z",
+    "connecteur_id": "prefecture-32",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "9ec8eaca-d07f-43f5-ae95-79aacad85e7d",
+    "departement_code": "32",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-05-13T17:00:00+02:00",
+    "date_fin": "2026-05-19T08:00:00+02:00",
+    "reference_arrete": "32-2026-05-12-00003",
+    "autorite_signataire": "Le préfet du Gers",
+    "source_url": null,
+    "date_saisie": "2026-10-08T19:01:34.670Z",
+    "connecteur_id": "prefecture-32",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "dafc95d7-6e4b-42d9-83b4-dc520ad71f42",
+    "departement_code": "32",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-06-12T00:00:00+02:00",
+    "date_fin": "2026-09-30T00:00:00+02:00",
+    "reference_arrete": "32-2026-06-12-00002",
+    "autorite_signataire": "Le préfet du Gers",
+    "source_url": null,
+    "date_saisie": "2026-10-08T19:01:34.670Z",
+    "connecteur_id": "prefecture-32",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]
