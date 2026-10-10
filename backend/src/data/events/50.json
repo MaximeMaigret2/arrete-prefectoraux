@@ -1,0 +1,28 @@
+[
+  {
+    "id": "653d734e-cd50-40ee-8f3a-971d969cc00f",
+    "departement_code": "50",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-09-19T18:00:00+02:00",
+    "date_fin": "2025-09-22T08:00:00+02:00",
+    "reference_arrete": "50-2025-09-19-00001",
+    "autorite_signataire": "Le préfet de la Manche",
+    "source_url": null,
+    "date_saisie": "2026-10-10T18:43:40.039Z",
+    "connecteur_id": "prefecture-50",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "916b4d58-bb56-4f2f-a2a0-f8492e32ea96",
+    "departement_code": "50",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-12-31T12:00:00+01:00",
+    "date_fin": "2026-01-05T12:00:00+01:00",
+    "reference_arrete": "50-2025-12-31-00001",
+    "autorite_signataire": "Le préfet de la Manche",
+    "source_url": null,
+    "date_saisie": "2026-10-10T18:43:40.039Z",
+    "connecteur_id": "prefecture-50",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]
