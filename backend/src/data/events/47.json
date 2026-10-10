@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": "b848b6ee-ee68-4005-b332-fbde24ea8621",
+    "departement_code": "47",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-03-13T18:00:00+01:00",
+    "date_fin": "2026-03-16T00:00:00+01:00",
+    "reference_arrete": "47-2026-03-13-00002",
+    "autorite_signataire": "La directrice de cabinet du préfet de Lot-et-Garonne, Sophia SKRZYPEC (par délégation)",
+    "source_url": null,
+    "date_saisie": "2026-10-10T14:51:07.704Z",
+    "connecteur_id": "prefecture-47",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "2fec9be1-ea0f-410b-b300-e1289c744501",
+    "departement_code": "47",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-01-23T15:00:00+01:00",
+    "date_fin": "2026-01-26T00:00:00+01:00",
+    "reference_arrete": "47-2026-01-19-00003",
+    "autorite_signataire": "La directrice de cabinet du préfet de Lot-et-Garonne, Sophia SKRZYPEC (par délégation)",
+    "source_url": null,
+    "date_saisie": "2026-10-10T14:51:07.704Z",
+    "connecteur_id": "prefecture-47",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "6de64fba-918f-45d5-b16a-b38589323b09",
+    "departement_code": "47",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-05-07T18:00:00+02:00",
+    "date_fin": "2026-06-01T08:00:00+02:00",
+    "reference_arrete": "47-2026-05-07-00003",
+    "autorite_signataire": "La directrice de cabinet du préfet de Lot-et-Garonne, Sophia SKRZYPEC (par délégation)",
+    "source_url": null,
+    "date_saisie": "2026-10-10T14:51:07.704Z",
+    "connecteur_id": "prefecture-47",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "0a6330ea-46d1-48d4-877b-78c5f53d2a89",
+    "departement_code": "47",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-03-29T15:00:00+02:00",
+    "date_fin": "2026-03-30T12:00:00+02:00",
+    "reference_arrete": "47-2026-03-29-00001",
+    "autorite_signataire": "Le secrétaire général de la préfecture de Lot-et-Garonne, Cédric BOUET (par délégation)",
+    "source_url": null,
+    "date_saisie": "2026-10-10T14:51:07.704Z",
+    "connecteur_id": "prefecture-47",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]
