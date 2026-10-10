@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": "6a786a39-9559-4d90-bbd1-5c9f38cb8928",
+    "departement_code": "52",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-01-07T00:00:00+01:00",
+    "date_fin": "2025-02-07T00:00:00+01:00",
+    "reference_arrete": "52-2025-01-00010",
+    "autorite_signataire": "La préfète de la Haute-Marne",
+    "source_url": null,
+    "date_saisie": "2026-10-10T23:25:41.575Z",
+    "connecteur_id": "prefecture-52",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "70d8abeb-5972-4d4c-a832-1efe3d8190e1",
+    "departement_code": "52",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-02-08T00:00:00+01:00",
+    "date_fin": "2025-03-08T00:00:00+01:00",
+    "reference_arrete": "52-2025-02-00022",
+    "autorite_signataire": "La préfète de la Haute-Marne",
+    "source_url": null,
+    "date_saisie": "2026-10-10T23:25:41.575Z",
+    "connecteur_id": "prefecture-52",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "d9210386-ef6e-4ffa-83d1-9aaa7d6b9d07",
+    "departement_code": "52",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-03-08T00:00:00+01:00",
+    "date_fin": "2026-03-03T00:00:00+01:00",
+    "reference_arrete": "52-2025-03-00022",
+    "autorite_signataire": "La préfète de la Haute-Marne",
+    "source_url": null,
+    "date_saisie": "2026-10-10T23:25:41.575Z",
+    "connecteur_id": "prefecture-52",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "be08a3a5-4085-4ad1-9065-4b2d63979395",
+    "departement_code": "52",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-03-06T00:00:00+01:00",
+    "date_fin": "2027-03-07T00:00:00+01:00",
+    "reference_arrete": "52-2026-03-000009",
+    "autorite_signataire": "La préfète de la Haute-Marne",
+    "source_url": null,
+    "date_saisie": "2026-10-10T23:25:41.575Z",
+    "connecteur_id": "prefecture-52",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]
