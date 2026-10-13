@@ -4,3 +4,8 @@
 # Windows). Les fichiers binaires sont detectes automatiquement par
 # "text=auto" et ne sont jamais convertis.
 * text=auto eol=lf
+
+# Journaux de collecte en JSON Lines (une entree par ligne, ajout en fin de
+# fichier) : fusion "union" = git garde les lignes ajoutees des deux cotes
+# au lieu de signaler un conflit (ex. deux PC qui collectent en parallele).
+backend/src/data/*.jsonl merge=union

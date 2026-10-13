@@ -98,8 +98,8 @@ beforeEach(async () => {
   // `services/computeDepartementState.ts`).
   connecteursReels = (await lireOuAbsent(path.join(REAL_DATA_DIR, 'connecteurs.json'))) ?? '[]\n';
   await writeFile(path.join(tempDataDir, 'connecteurs.json'), connecteursReels, 'utf-8');
-  await writeFile(path.join(tempDataDir, 'executions.json'), '[]\n', 'utf-8');
-  await writeFile(path.join(tempDataDir, 'anomalies.json'), '[]\n', 'utf-8');
+  await writeFile(path.join(tempDataDir, 'executions.jsonl'), '', 'utf-8');
+  await writeFile(path.join(tempDataDir, 'anomalies.jsonl'), '', 'utf-8');
   await writeFile(path.join(tempDataDir, 'events', '99.json'), '[]\n', 'utf-8');
 
   html = await readFile(FIXTURE_HTML_PATH, 'utf-8');

@@ -26,7 +26,7 @@ import type { Connecteur as ConnecteurEntree } from '../../../src/models/index.j
  *
  * Q-006 (lot Qualité — Durcissement, 2026-08-22) : ce test écrivait
  * auparavant directement dans les vrais fichiers de production
- * (`connecteurs.json`/`events/19.json`/`anomalies.json`/`executions.json`),
+ * (`connecteurs.json`/`events/19.json`/`anomalies.jsonl`/`executions.jsonl`),
  * snapshot/restore en `afterEach`. C'est exactement ce mécanisme qui s'est
  * auto-contaminé le 2026-08-21/22 : un run tué en cours (plafond
  * `device_bash`) a laissé un connecteur `test-idempotence-connecteur-19` et
@@ -100,8 +100,8 @@ beforeEach(async () => {
   const reels = JSON.parse(connecteursReels) as Array<Record<string, unknown>>;
   const patches: Array<Record<string, unknown>> = [...reels, ENTREE];
   await writeFile(path.join(tempDataDir, 'connecteurs.json'), JSON.stringify(patches, null, 2) + '\n', 'utf-8');
-  await writeFile(path.join(tempDataDir, 'executions.json'), '[]\n', 'utf-8');
-  await writeFile(path.join(tempDataDir, 'anomalies.json'), '[]\n', 'utf-8');
+  await writeFile(path.join(tempDataDir, 'executions.jsonl'), '', 'utf-8');
+  await writeFile(path.join(tempDataDir, 'anomalies.jsonl'), '', 'utf-8');
   await writeFile(path.join(tempDataDir, 'events', '19.json'), '[]\n', 'utf-8');
 
   html = await readFile(FIXTURE_HTML_PATH, 'utf-8');

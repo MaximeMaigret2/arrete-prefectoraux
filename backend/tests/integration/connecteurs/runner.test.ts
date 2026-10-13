@@ -37,8 +37,8 @@ import type { Connecteur, ResultatCollecte } from '../../../src/connecteurs/type
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '../../../src/data');
 const CONNECTEURS_PATH = path.join(DATA_DIR, 'connecteurs.json');
-const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.json');
-const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.json');
+const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.jsonl');
+const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.jsonl');
 const EVENTS_15_PATH = path.join(DATA_DIR, 'events', '15.json');
 
 const FAKE_CONNECTEUR_ID = 'test-fake-connecteur-runner-integration';
@@ -102,8 +102,8 @@ beforeEach(async () => {
     },
   ];
   await writeFile(CONNECTEURS_PATH, JSON.stringify(patches, null, 2) + '\n', 'utf-8');
-  await writeFile(EXECUTIONS_PATH, snapshotExecutions ?? '[]\n', 'utf-8');
-  await writeFile(ANOMALIES_PATH, snapshotAnomalies ?? '[]\n', 'utf-8');
+  await writeFile(EXECUTIONS_PATH, snapshotExecutions ?? '', 'utf-8');
+  await writeFile(ANOMALIES_PATH, snapshotAnomalies ?? '', 'utf-8');
   await writeFile(EVENTS_15_PATH, '[]\n', 'utf-8');
   resetDataStoreCache();
 });
@@ -150,7 +150,7 @@ describe("US3 — publication directe d'un candidat complet et non ambigu (T045)
 
     const store = await loadDataStore(true);
     // Filtré sur ce connecteur plutôt que `store.anomalies` en entier :
-    // `anomalies.json` est un fichier réel partagé par toutes les suites de
+    // `anomalies.jsonl` est un fichier réel partagé par toutes les suites de
     // tests de ce répertoire, potentiellement exécutées en parallèle par
     // vitest (fichiers de test distincts = processus/workers distincts) —
     // seules les anomalies produites par CE connecteur concernent cette

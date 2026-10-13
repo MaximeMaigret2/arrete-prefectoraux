@@ -16,7 +16,7 @@ import type { Connecteur, ResultatCollecte } from '../../../src/connecteurs/type
  * `data/loader.ts` n'expose pas d'indirection testable pour le
  * répertoire de données (Principe 5 — pas de complexité ajoutée sans
  * besoin concret) : ce test écrit donc temporairement dans les vrais
- * fichiers `connecteurs.json`/`executions.json`/`anomalies.json`/
+ * fichiers `connecteurs.json`/`executions.jsonl`/`anomalies.jsonl`/
  * `events/2A.json` (département `2A`, inutilisé par les fixtures
  * existantes — cf. T012), et restaure systématiquement l'état d'origine
  * après chaque test, y compris en cas d'échec (`afterEach`). La
@@ -28,8 +28,8 @@ import type { Connecteur, ResultatCollecte } from '../../../src/connecteurs/type
 
 const DATA_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../../src/data');
 const CONNECTEURS_PATH = path.join(DATA_DIR, 'connecteurs.json');
-const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.json');
-const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.json');
+const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.jsonl');
+const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.jsonl');
 const EVENTS_2A_PATH = path.join(DATA_DIR, 'events', '2A.json');
 
 const FAKE_CONNECTEUR_ID = 'test-fake-connecteur-runner';
@@ -78,8 +78,8 @@ beforeEach(async () => {
     type_connecteur: 'page_web',
   });
   await writeFile(CONNECTEURS_PATH, JSON.stringify(patches, null, 2) + '\n', 'utf-8');
-  await writeFile(EXECUTIONS_PATH, '[]\n', 'utf-8');
-  await writeFile(ANOMALIES_PATH, '[]\n', 'utf-8');
+  await writeFile(EXECUTIONS_PATH, '', 'utf-8');
+  await writeFile(ANOMALIES_PATH, '', 'utf-8');
   await writeFile(EVENTS_2A_PATH, '[]\n', 'utf-8');
   resetDataStoreCache();
 });

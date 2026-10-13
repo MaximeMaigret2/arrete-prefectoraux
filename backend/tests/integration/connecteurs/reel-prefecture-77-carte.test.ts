@@ -21,8 +21,8 @@ import { computeDepartementState } from '../../../src/services/computeDepartemen
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '../../../src/data');
-const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.json');
-const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.json');
+const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.jsonl');
+const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.jsonl');
 const EVENTS_77_PATH = path.join(DATA_DIR, 'events', '77.json');
 // Bug corrigé (2026-08-30) : ce test appelle executerConnecteur() contre le VRAI
 // connecteur `prefecture-77` (registry.ts non redirigé, cf. commentaire d'en-tête), qui
@@ -90,8 +90,8 @@ beforeEach(async () => {
   snapshotEvents77 = await lireOuAbsent(EVENTS_77_PATH);
   snapshotConnecteurs = await lireOuAbsent(CONNECTEURS_PATH);
 
-  await writeFile(EXECUTIONS_PATH, snapshotExecutions ?? '[]\n', 'utf-8');
-  await writeFile(ANOMALIES_PATH, snapshotAnomalies ?? '[]\n', 'utf-8');
+  await writeFile(EXECUTIONS_PATH, snapshotExecutions ?? '', 'utf-8');
+  await writeFile(ANOMALIES_PATH, snapshotAnomalies ?? '', 'utf-8');
   // Historique '77' vidé pour ce test (même convention que reel-prefecture-13-carte.test.ts).
   await writeFile(EVENTS_77_PATH, '[]\n', 'utf-8');
   resetDataStoreCache();

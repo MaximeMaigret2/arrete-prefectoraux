@@ -27,8 +27,8 @@ import { computeDepartementState } from '../../../src/services/computeDepartemen
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '../../../src/data');
-const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.json');
-const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.json');
+const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.jsonl');
+const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.jsonl');
 const EVENTS_13_PATH = path.join(DATA_DIR, 'events', '13.json');
 // Bug corrigé (2026-08-30) : ce test appelle executerConnecteur() contre le VRAI
 // connecteur `prefecture-13` (registry.ts non redirigé, cf. commentaire d'en-tête), qui
@@ -85,8 +85,8 @@ beforeEach(async () => {
   snapshotEvents13 = await lireOuAbsent(EVENTS_13_PATH);
   snapshotConnecteurs = await lireOuAbsent(CONNECTEURS_PATH);
 
-  await writeFile(EXECUTIONS_PATH, snapshotExecutions ?? '[]\n', 'utf-8');
-  await writeFile(ANOMALIES_PATH, snapshotAnomalies ?? '[]\n', 'utf-8');
+  await writeFile(EXECUTIONS_PATH, snapshotExecutions ?? '', 'utf-8');
+  await writeFile(ANOMALIES_PATH, snapshotAnomalies ?? '', 'utf-8');
   // Historique '13' vidé pour ce test (comme idempotence.test.ts/T046) :
   // les événements de seed existants (interdiction 2026-05 puis levée)
   // rendraient la détection de doublon/l'état "avant collecte" ambigus.

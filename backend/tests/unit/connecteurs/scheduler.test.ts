@@ -25,8 +25,8 @@ import type { Connecteur, ResultatCollecte } from '../../../src/connecteurs/type
 
 const DATA_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '../../../src/data');
 const CONNECTEURS_PATH = path.join(DATA_DIR, 'connecteurs.json');
-const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.json');
-const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.json');
+const EXECUTIONS_PATH = path.join(DATA_DIR, 'executions.jsonl');
+const ANOMALIES_PATH = path.join(DATA_DIR, 'anomalies.jsonl');
 const EVENTS_06_PATH = path.join(DATA_DIR, 'events', '06.json');
 const EVENTS_59_PATH = path.join(DATA_DIR, 'events', '59.json');
 
@@ -84,8 +84,8 @@ beforeEach(async () => {
     },
   );
   await writeFile(CONNECTEURS_PATH, JSON.stringify(patches, null, 2) + '\n', 'utf-8');
-  await writeFile(EXECUTIONS_PATH, '[]\n', 'utf-8');
-  await writeFile(ANOMALIES_PATH, '[]\n', 'utf-8');
+  await writeFile(EXECUTIONS_PATH, '', 'utf-8');
+  await writeFile(ANOMALIES_PATH, '', 'utf-8');
   await writeFile(EVENTS_06_PATH, '[]\n', 'utf-8');
   await writeFile(EVENTS_59_PATH, '[]\n', 'utf-8');
   resetDataStoreCache();

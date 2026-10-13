@@ -3,7 +3,7 @@ import { configDefaults, defineConfig } from 'vitest/config';
 export default defineConfig({
   test: {
     // Beaucoup de suites (tests/unit/connecteurs, tests/integration/connecteurs) lisent/écrivent
-    // les VRAIS fichiers src/data/*.json (connecteurs.json, executions.json, anomalies.json,
+    // les VRAIS fichiers src/data/ (connecteurs.json, executions.jsonl, anomalies.jsonl,
     // events/*.json) via un patron snapshot (beforeEach) + restauration (afterEach). Ce patron
     // suppose une exécution séquentielle des fichiers de test : en parallèle, plusieurs suites
     // écrivent en même temps sur les mêmes fichiers réels et se corrompent mutuellement

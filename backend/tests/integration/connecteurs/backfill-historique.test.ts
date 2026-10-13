@@ -839,8 +839,8 @@ describe('backfill-historique — non-duplication en cas de resollicitation volo
     const connecteursReels = (await lireOuAbsent(path.join(REAL_DATA_DIR, 'connecteurs.json'))) ?? '[]\n';
     const reels = JSON.parse(connecteursReels) as Array<Record<string, unknown>>;
     await writeFile(path.join(tempDataDir, 'connecteurs.json'), JSON.stringify([...reels, ENTREE], null, 2), 'utf-8');
-    await writeFile(path.join(tempDataDir, 'executions.json'), '[]', 'utf-8');
-    await writeFile(path.join(tempDataDir, 'anomalies.json'), '[]', 'utf-8');
+    await writeFile(path.join(tempDataDir, 'executions.jsonl'), '', 'utf-8');
+    await writeFile(path.join(tempDataDir, 'anomalies.jsonl'), '', 'utf-8');
     await writeFile(path.join(tempDataDir, 'events', '19.json'), '[]', 'utf-8');
 
     html = await readFile(FIXTURE_HTML_PATH, 'utf-8');

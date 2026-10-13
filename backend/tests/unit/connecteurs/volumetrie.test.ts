@@ -220,8 +220,8 @@ describe('estimerVolumeMoyenParMois / auditerProfondeurs — décision par écha
         type_connecteur: 'page_web',
       }));
       await writeFile(path.join(tempDataDir, 'connecteurs.json'), JSON.stringify(connecteursJson, null, 2), 'utf-8');
-      await writeFile(path.join(tempDataDir, 'executions.json'), '[]', 'utf-8');
-      await writeFile(path.join(tempDataDir, 'anomalies.json'), '[]', 'utf-8');
+      await writeFile(path.join(tempDataDir, 'executions.jsonl'), '', 'utf-8');
+      await writeFile(path.join(tempDataDir, 'anomalies.jsonl'), '', 'utf-8');
       await writeFile(path.join(tempDataDir, 'registre-sources.yaml'), '[]', 'utf-8');
 
       for (const c of connecteurs) {
