@@ -362,5 +362,44 @@
     "date_saisie": "2026-09-29T17:05:33.555Z",
     "connecteur_id": "prefecture-08",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "77210fee-433b-4a39-a7f5-32435876ad46",
+    "departement_code": "08",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-01T08:00:00+02:00",
+    "date_fin": "2026-10-05T08:00:00+02:00",
+    "reference_arrete": "8-2026-09-28-00002",
+    "autorite_signataire": "Le Préfet des Ardennes",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-08",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "62444800-ffd8-45f5-9587-40affdb0d26f",
+    "departement_code": "08",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-08T08:00:00+02:00",
+    "date_fin": "2026-10-12T08:00:00+02:00",
+    "reference_arrete": "8-2026-10-05-00002",
+    "autorite_signataire": "Le Préfet des Ardennes",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-08",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "56997bc0-fbdc-4157-9f7f-cafa10e33314",
+    "departement_code": "08",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-15T08:00:00+02:00",
+    "date_fin": "2026-10-19T08:00:00+02:00",
+    "reference_arrete": "8-2026-10-12-00005",
+    "autorite_signataire": "Le Préfet des Ardennes",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-08",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

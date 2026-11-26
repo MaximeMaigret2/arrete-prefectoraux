@@ -128,5 +128,57 @@
     "date_saisie": "2026-09-29T17:05:33.497Z",
     "connecteur_id": "prefecture-07",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "764422f1-d4e5-4a7c-99db-67cf46ef75a6",
+    "departement_code": "07",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-01-10T14:00:00+01:00",
+    "date_fin": "2025-01-13T14:00:00+01:00",
+    "reference_arrete": "07-2025-01-10-00005",
+    "autorite_signataire": "La préfète de l'Ardèche",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-07",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "3c720f34-341e-4d78-81e0-291ad6dd43d3",
+    "departement_code": "07",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-01-17T14:00:00+01:00",
+    "date_fin": "2025-01-20T14:00:00+01:00",
+    "reference_arrete": "07-2025-01-15-00004",
+    "autorite_signataire": "La préfète de l'Ardèche",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-07",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "17a75654-a8ad-47f0-9069-af8f75446da4",
+    "departement_code": "07",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-02-14T14:00:00+01:00",
+    "date_fin": "2025-02-17T14:00:00+01:00",
+    "reference_arrete": "07-2025-02-13-00004",
+    "autorite_signataire": "La préfète de l'Ardèche",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-07",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "fd6ad067-e2ed-4146-8e55-08d464781ad8",
+    "departement_code": "07",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-09T00:00:00+02:00",
+    "date_fin": "2027-02-01T23:59:00+01:00",
+    "reference_arrete": "07-2026-10-05-00003",
+    "autorite_signataire": "Le préfet de l'Ardèche",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-07",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

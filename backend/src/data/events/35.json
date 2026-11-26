@@ -661,5 +661,18 @@
     "date_saisie": "2026-09-20T16:53:04.941Z",
     "connecteur_id": "prefecture-35",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "127cdd49-a65f-46ee-826a-051db89cc6dc",
+    "departement_code": "35",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-01T08:00:00+02:00",
+    "date_fin": "2027-01-01T08:00:00+01:00",
+    "reference_arrete": "35-2026-09-22-00001",
+    "autorite_signataire": "La préfète d'Ille-et-Vilaine",
+    "source_url": null,
+    "date_saisie": "2026-11-26T19:55:20.729Z",
+    "connecteur_id": "prefecture-35",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]
