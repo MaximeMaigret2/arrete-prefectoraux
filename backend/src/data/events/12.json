@@ -115,5 +115,18 @@
     "date_saisie": "2026-09-29T17:05:33.956Z",
     "connecteur_id": "prefecture-12",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "4f262fa4-a139-43a3-af78-2337f87a4bf9",
+    "departement_code": "12",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-03T00:00:00+02:00",
+    "date_fin": "2026-12-15T23:59:00+01:00",
+    "reference_arrete": "Arrêté préfectoral du 2 octobre 2026 (rave-party)",
+    "autorite_signataire": "La préfète de l'Aveyron",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-12",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

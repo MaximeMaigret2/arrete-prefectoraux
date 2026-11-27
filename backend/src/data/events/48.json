@@ -752,5 +752,44 @@
     "date_saisie": "2026-10-10T17:08:21.985065Z",
     "connecteur_id": "prefecture-48",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "8dad15d3-cc38-4696-a270-44c3bb1ebe6f",
+    "departement_code": "48",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-16T12:00:00+02:00",
+    "date_fin": "2026-10-19T12:00:00+02:00",
+    "reference_arrete": "PREF-CAB-SIDPC-2026-288-001",
+    "autorite_signataire": "La sous-préfète, directrice de cabinet de la préfecture de la Lozère (par délégation)",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-48",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "38580c67-cdb9-4b9e-bf44-fd6e90553539",
+    "departement_code": "48",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-23T12:00:00+02:00",
+    "date_fin": "2026-10-26T12:00:00+01:00",
+    "reference_arrete": "PREF-CAB-SIDPC-2026-295-001",
+    "autorite_signataire": "La sous-préfète, directrice de cabinet de la préfecture de la Lozère (par délégation)",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-48",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "22b05e26-eedb-40f9-84d5-5e1f7524261d",
+    "departement_code": "48",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-11-20T00:00:00+01:00",
+    "date_fin": "2026-11-23T12:00:00+01:00",
+    "reference_arrete": "PREF-CAB-SIDPC-2026-324-001",
+    "autorite_signataire": "La sous-préfète, directrice de cabinet de la préfecture de la Lozère (par délégation)",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-48",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

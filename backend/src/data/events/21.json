@@ -102,5 +102,18 @@
     "date_saisie": "2026-09-30T07:44:58.582Z",
     "connecteur_id": "prefecture-21",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "8132a73f-bcbf-4ed4-9b79-722bbe754245",
+    "departement_code": "21",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-09T16:00:00+02:00",
+    "date_fin": "2026-11-15T23:59:00+01:00",
+    "reference_arrete": "1647",
+    "autorite_signataire": "La préfète de la Côte-d'Or",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-21",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

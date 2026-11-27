@@ -687,5 +687,31 @@
     "date_saisie": "2026-10-07T09:00:00.000Z",
     "connecteur_id": "prefecture-38",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "37c9cec8-0363-4520-bfad-9fb25f7737b5",
+    "departement_code": "38",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-09T18:00:00+02:00",
+    "date_fin": "2026-10-12T08:00:00+02:00",
+    "reference_arrete": "38-2026-10-08-00009",
+    "autorite_signataire": "La préfète de l'Isère",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-38",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "fb5caa7b-62ab-4fd0-8a09-69255ff80ac8",
+    "departement_code": "38",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-31T12:00:00+01:00",
+    "date_fin": "2026-11-02T08:00:00+01:00",
+    "reference_arrete": "38-2026-10-31-00001",
+    "autorite_signataire": "La préfète de l'Isère",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-38",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

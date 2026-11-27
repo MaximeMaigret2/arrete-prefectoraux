@@ -128,5 +128,18 @@
     "date_saisie": "2026-10-09T20:59:15.190Z",
     "connecteur_id": "prefecture-42",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "d5483941-b238-460c-8c2d-be8d64e1ab09",
+    "departement_code": "42",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-31T00:00:00+01:00",
+    "date_fin": "2026-11-01T23:59:00+01:00",
+    "reference_arrete": "DS-2026-2267",
+    "autorite_signataire": "Le préfet de la Loire",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-42",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

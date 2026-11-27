@@ -1064,5 +1064,83 @@
     "date_saisie": "2026-10-11T00:12:03.243Z",
     "connecteur_id": "prefecture-53",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "1c3b35fa-ae6d-4026-af11-4eca5e368ec6",
+    "departement_code": "53",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-16T12:00:00+02:00",
+    "date_fin": "2026-10-19T12:00:00+02:00",
+    "reference_arrete": "53-2026-10-13-00001",
+    "autorite_signataire": "La préfète de la Mayenne",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-53",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "856399f0-1eb0-4312-916b-4506effbb29e",
+    "departement_code": "53",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-23T12:00:00+02:00",
+    "date_fin": "2026-10-26T12:00:00+01:00",
+    "reference_arrete": "53-2026-10-20-00001",
+    "autorite_signataire": "La préfète de la Mayenne",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-53",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "8c6e0f5a-1d30-44b8-b86a-e4806ac210d2",
+    "departement_code": "53",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-30T12:00:00+01:00",
+    "date_fin": "2026-11-02T12:00:00+01:00",
+    "reference_arrete": "53-2026-10-29-00002",
+    "autorite_signataire": "La préfète de la Mayenne",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-53",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "c63d358e-a72c-4ba6-b377-bc31976ba682",
+    "departement_code": "53",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-11-13T12:00:00+01:00",
+    "date_fin": "2026-11-16T12:00:00+01:00",
+    "reference_arrete": "53-2026-11-10-00002",
+    "autorite_signataire": "La préfète de la Mayenne",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-53",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "24829e63-3f31-4466-84a2-a24ccf56c72c",
+    "departement_code": "53",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-11-20T12:00:00+01:00",
+    "date_fin": "2026-11-23T12:00:00+01:00",
+    "reference_arrete": "53-2026-11-17-00003",
+    "autorite_signataire": "La préfète de la Mayenne",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-53",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "09cc83e2-6b0e-4383-b7c1-18d30f67099d",
+    "departement_code": "53",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-11-27T12:00:00+01:00",
+    "date_fin": "2026-11-30T12:00:00+01:00",
+    "reference_arrete": "53-2026-11-24-00002",
+    "autorite_signataire": "La préfète de la Mayenne",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-53",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

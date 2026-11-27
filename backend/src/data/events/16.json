@@ -388,5 +388,70 @@
     "date_saisie": "2026-09-29T17:05:34.099Z",
     "connecteur_id": "prefecture-16",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "06b1ed14-6090-42ea-a357-156e606daa0a",
+    "departement_code": "16",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-02T18:00:00+02:00",
+    "date_fin": "2026-10-05T08:00:00+02:00",
+    "reference_arrete": "16-2026-10-01-00001",
+    "autorite_signataire": "Le préfet de la Charente",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-16",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "a3ce7e37-4ebf-44f2-ba9d-bb5182a67462",
+    "departement_code": "16",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-09T18:00:00+02:00",
+    "date_fin": "2026-10-12T08:00:00+02:00",
+    "reference_arrete": "16-2026-10-08-00003",
+    "autorite_signataire": "Le préfet de la Charente",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-16",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "7680fb2c-32da-4d30-8b34-6b0d74203b54",
+    "departement_code": "16",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-16T18:00:00+02:00",
+    "date_fin": "2026-10-19T08:00:00+02:00",
+    "reference_arrete": "16-2026-10-14-00002",
+    "autorite_signataire": "Le préfet de la Charente",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-16",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "475e300a-4994-4573-a290-4d4e4ea7c377",
+    "departement_code": "16",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-30T18:00:00+01:00",
+    "date_fin": "2026-11-02T08:00:00+01:00",
+    "reference_arrete": "16-2026-10-29-00001",
+    "autorite_signataire": "Le préfet de la Charente",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-16",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "47717e7d-0c9b-4667-98a4-c34e3dcac435",
+    "departement_code": "16",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-11-20T18:00:00+01:00",
+    "date_fin": "2026-11-23T08:00:00+01:00",
+    "reference_arrete": "16-2026-11-18-00001",
+    "autorite_signataire": "Le préfet de la Charente",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-16",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

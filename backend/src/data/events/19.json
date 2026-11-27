@@ -1038,5 +1038,31 @@
     "date_saisie": "2026-09-29T17:39:38.638Z",
     "connecteur_id": "prefecture-19",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "85e83e0e-8f7b-4957-be43-f34e38c2f20a",
+    "departement_code": "19",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-10-21T08:00:00+02:00",
+    "date_fin": "2026-11-16T08:00:00+01:00",
+    "reference_arrete": "19-2026-10-20-00001",
+    "autorite_signataire": "Le préfet de la Corrèze",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-19",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "50767663-fc39-468e-b4f4-2a70b06abe77",
+    "departement_code": "19",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-11-20T08:00:00+01:00",
+    "date_fin": "2026-12-16T08:00:00+01:00",
+    "reference_arrete": "19-2026-11-18-00001",
+    "autorite_signataire": "Le préfet de la Corrèze",
+    "source_url": null,
+    "date_saisie": "2026-11-27T13:37:39.745Z",
+    "connecteur_id": "prefecture-19",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]
