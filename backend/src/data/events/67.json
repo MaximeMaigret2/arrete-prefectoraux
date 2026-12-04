@@ -1,0 +1,15 @@
+[
+  {
+    "id": "e4c0e258-3587-4974-93f3-0edcf12ba5e7",
+    "departement_code": "67",
+    "type_evenement": "interdiction",
+    "date_debut": "2024-10-11T21:00:00+02:00",
+    "date_fin": "2024-10-14T08:00:00+02:00",
+    "reference_arrete": "Arrêté préfectoral du 11/10/2024",
+    "autorite_signataire": "Le préfet du Bas-Rhin",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-67",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]

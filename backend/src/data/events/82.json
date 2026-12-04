@@ -1,0 +1,54 @@
+[
+  {
+    "id": "d7655ae7-349a-4fb9-90a0-c2bad4ff0bd4",
+    "departement_code": "82",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-05-08T00:00:00+02:00",
+    "date_fin": "2025-05-12T23:59:00+02:00",
+    "reference_arrete": "82-2025-05-07-00009",
+    "autorite_signataire": "Le préfet de Tarn-et-Garonne",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-82",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "951ccb66-dbea-42ad-ab6f-12e182eebf2c",
+    "departement_code": "82",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-06-06T00:00:00+02:00",
+    "date_fin": "2025-10-05T00:00:00+02:00",
+    "reference_arrete": "82-2025-06-06-00003",
+    "autorite_signataire": "Le préfet de Tarn-et-Garonne",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-82",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "7440f48c-8783-4171-95ab-8de30b83c390",
+    "departement_code": "82",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-03-06T00:00:00+01:00",
+    "date_fin": "2026-03-10T18:00:00+01:00",
+    "reference_arrete": "82-2026-03-06-00004",
+    "autorite_signataire": "Le préfet de Tarn-et-Garonne",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-82",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "0aebde2b-ad27-4510-9771-f095a20f4cd2",
+    "departement_code": "82",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-04-08T00:00:00+02:00",
+    "date_fin": "2026-10-04T23:59:00+02:00",
+    "reference_arrete": "82-2026-04-08-00007",
+    "autorite_signataire": "Le préfet de Tarn-et-Garonne",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-82",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "7edb0257-4e56-457b-8d22-80a2b052ec68",
+    "departement_code": "64",
+    "type_evenement": "interdiction",
+    "date_debut": "2021-05-15T00:00:00+02:00",
+    "date_fin": "2021-05-16T23:59:00+02:00",
+    "reference_arrete": "64-2021-05-12-00009",
+    "autorite_signataire": "Le préfet des Pyrénées-Atlantiques",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-64",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "ceb00230-32ac-4291-9924-fa1844057ac8",
+    "departement_code": "64",
+    "type_evenement": "interdiction",
+    "date_debut": "2022-05-21T00:00:00+02:00",
+    "date_fin": "2022-05-22T23:59:00+02:00",
+    "reference_arrete": "64-2022-05-20-00003",
+    "autorite_signataire": "Le préfet des Pyrénées-Atlantiques",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-64",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "e3a1cf69-9a94-482b-af16-cb1bfbfdd009",
+    "departement_code": "64",
+    "type_evenement": "interdiction",
+    "date_debut": "2023-05-18T14:00:00+02:00",
+    "date_fin": "2023-05-22T00:00:00+02:00",
+    "reference_arrete": "64-2023-05-18-00001",
+    "autorite_signataire": "Le préfet des Pyrénées-Atlantiques",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-64",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "a990c6b1-1b0e-43dd-a2f3-463ec6e49783",
+    "departement_code": "64",
+    "type_evenement": "interdiction",
+    "date_debut": "2023-07-21T12:00:00+02:00",
+    "date_fin": "2023-07-24T08:00:00+02:00",
+    "reference_arrete": "64-2023-07-21-00001",
+    "autorite_signataire": "Le préfet des Pyrénées-Atlantiques",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-64",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "873753db-3653-428d-8ddd-9801c1066da6",
+    "departement_code": "64",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-07-09T06:00:00+02:00",
+    "date_fin": "2025-07-15T06:00:00+02:00",
+    "reference_arrete": "64-2025-07-08-00006",
+    "autorite_signataire": "Le préfet des Pyrénées-Atlantiques",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-64",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "477ede95-15c4-49a0-9f6e-65dd5a2da82e",
+    "departement_code": "64",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-07-15T06:00:00+02:00",
+    "date_fin": "2026-07-20T06:00:00+02:00",
+    "reference_arrete": "64-2026-07-03-00008",
+    "autorite_signataire": "Le préfet des Pyrénées-Atlantiques",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-64",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]

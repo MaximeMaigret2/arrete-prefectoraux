@@ -1,0 +1,28 @@
+[
+  {
+    "id": "73e1a363-7c30-42b0-b6ab-c4d476f1cfa1",
+    "departement_code": "62",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-04-21T00:00:00+02:00",
+    "date_fin": "2026-08-31T23:59:00+02:00",
+    "reference_arrete": "62-2026-04-21-00001",
+    "autorite_signataire": "Le préfet du Pas-de-Calais",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-62",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "c15d554e-32f1-49d4-9097-7bed6c6d8ff1",
+    "departement_code": "62",
+    "type_evenement": "interdiction",
+    "date_debut": "2026-09-04T00:00:00+02:00",
+    "date_fin": "2027-01-04T23:59:00+01:00",
+    "reference_arrete": "62-2026-09-04-00003",
+    "autorite_signataire": "Le préfet du Pas-de-Calais",
+    "source_url": null,
+    "date_saisie": "2026-12-04T12:32:29.000Z",
+    "connecteur_id": "prefecture-62",
+    "methode_collecte": "manuelle_verifiee"
+  }
+]
