@@ -1051,5 +1051,31 @@
     "date_saisie": "2026-12-04T12:32:29.000Z",
     "connecteur_id": "prefecture-61",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "d142433f-e7e0-479c-b805-5c3fa0b5ee5d",
+    "departement_code": "61",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-01-10T19:00:00+01:00",
+    "date_fin": "2025-01-13T07:00:00+01:00",
+    "reference_arrete": "1013-2024-020 (RAA spécial n°7 du 10/01/2025)",
+    "autorite_signataire": "Le préfet de l'Orne",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:12:35.901Z",
+    "connecteur_id": "prefecture-61",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "162a8e7f-714d-4fe2-b6ca-34672ccf662c",
+    "departement_code": "61",
+    "type_evenement": "interdiction",
+    "date_debut": "2024-05-07T20:00:00+02:00",
+    "date_fin": "2024-05-13T07:00:00+02:00",
+    "reference_arrete": "1013-24-0194 (RAA spécial n°4 du 07/05/2024)",
+    "autorite_signataire": "Le préfet de l'Orne",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:12:35.901Z",
+    "connecteur_id": "prefecture-61",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

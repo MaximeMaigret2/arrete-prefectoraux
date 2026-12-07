@@ -830,5 +830,31 @@
     "date_saisie": "2026-12-04T12:32:29.000Z",
     "connecteur_id": "prefecture-68",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "cb426860-6003-4706-9d6b-d10c9c563091",
+    "departement_code": "68",
+    "type_evenement": "interdiction",
+    "date_debut": "2023-08-11T18:00:00+02:00",
+    "date_fin": "2023-08-16T08:00:00+02:00",
+    "reference_arrete": "BSI-2023-222-01",
+    "autorite_signataire": "Le préfet du Haut-Rhin",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:12:35.901Z",
+    "connecteur_id": "prefecture-68",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "f2b126a8-1229-4732-a5df-ae83c69f51d2",
+    "departement_code": "68",
+    "type_evenement": "interdiction",
+    "date_debut": "2023-10-27T18:00:00+02:00",
+    "date_fin": "2023-11-02T08:00:00+01:00",
+    "reference_arrete": "Arrêté préfectoral du 27/10/2023 (RAA n°101 du 27/10/2023)",
+    "autorite_signataire": "Le préfet du Haut-Rhin",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:12:35.901Z",
+    "connecteur_id": "prefecture-68",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]

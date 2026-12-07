@@ -557,5 +557,70 @@
     "date_saisie": "2026-12-04T12:32:29.000Z",
     "connecteur_id": "prefecture-80",
     "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "e2686b68-ef3d-46c0-9c3f-7a88fb8a601e",
+    "departement_code": "80",
+    "type_evenement": "interdiction",
+    "date_debut": "2022-12-30T08:00:00+01:00",
+    "date_fin": "2023-01-02T08:00:00+01:00",
+    "reference_arrete": "80-2022-12-09-00002",
+    "autorite_signataire": "Le préfet de la Somme",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:11:03.460Z",
+    "connecteur_id": "prefecture-80",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "d265edbf-e16b-41f8-85e2-628038c78999",
+    "departement_code": "80",
+    "type_evenement": "interdiction",
+    "date_debut": "2023-05-26T17:00:00+02:00",
+    "date_fin": "2023-05-30T08:00:00+02:00",
+    "reference_arrete": "80-2023-05-26-00001",
+    "autorite_signataire": "Le préfet de la Somme",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:11:03.460Z",
+    "connecteur_id": "prefecture-80",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "cac50e0e-1d12-4c66-8a70-be13a874279a",
+    "departement_code": "80",
+    "type_evenement": "interdiction",
+    "date_debut": "2023-12-30T08:00:00+01:00",
+    "date_fin": "2024-01-02T08:00:00+01:00",
+    "reference_arrete": "80-2023-12-19-00005",
+    "autorite_signataire": "Le préfet de la Somme",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:11:03.460Z",
+    "connecteur_id": "prefecture-80",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "f13c0075-aa9a-4156-b3fd-f5da1dd35297",
+    "departement_code": "80",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-02-22T14:00:00+01:00",
+    "date_fin": "2025-02-25T09:00:00+01:00",
+    "reference_arrete": "80-2025-02-23-00001",
+    "autorite_signataire": "Le préfet de la Somme",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:11:03.460Z",
+    "connecteur_id": "prefecture-80",
+    "methode_collecte": "manuelle_verifiee"
+  },
+  {
+    "id": "94e6d822-20f3-4600-b309-cee88d396ddd",
+    "departement_code": "80",
+    "type_evenement": "interdiction",
+    "date_debut": "2025-12-21T00:00:00+01:00",
+    "date_fin": "2025-12-22T09:00:00+01:00",
+    "reference_arrete": "80-2025-12-20-00003",
+    "autorite_signataire": "Le préfet de la Somme",
+    "source_url": null,
+    "date_saisie": "2026-12-07T09:11:03.460Z",
+    "connecteur_id": "prefecture-80",
+    "methode_collecte": "manuelle_verifiee"
   }
 ]
